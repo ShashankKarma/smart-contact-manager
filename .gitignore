@@ -1,0 +1,10 @@
+target/
+.vscode/
+.DS_Store
+*.class
+*.jar
+*.war
+*.ear
+*.ctxt
+.mtj.tmp/
+*.db
